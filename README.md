@@ -43,65 +43,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Google Drive](https://google.com)**  
-
-  Cloud file storage and real-time collaborative workspace with AI-powered search, desktop sync clients, and Google Workspace integration.
-
-
-
-- **[Microsoft OneDrive](https://microsoft.com)**  
-
-  Personal and enterprise cloud storage platform tightly integrated with Windows, Microsoft 365, SharePoint, and Personal Vault security.
-
-
-
-- **[Dropbox](https://dropbox.com)**  
-
-  Pioneer in block-level cloud file synchronization, cross-platform desktop sync, and external file sharing workflows.
-
-
-
-- **[Box](https://box.com)**  
-
-  Enterprise cloud content management platform engineered for automated governance, compliance, and secure external collaboration.
-
-
-
-- **[Egnyte](https://egnyte.com)**  
-
-  Hybrid cloud file management and content governance platform built for regulated industries and large unstructured file repositories.
-
-
-
-- **[Nextcloud Hub (Hosted Enterprise)](https://nextcloud.com)**  
-
-  Managed enterprise content collaboration suite combining file sync and share, real-time office editing, groupware, and video calls.
-
-
-
-- **[Backblaze B2 Cloud Storage](https://backblaze.com)**  
-
-  S3-compatible cloud object and file backup storage offering low-cost per-terabyte pricing and native desktop/NAS sync integrations.
-
-
-
-- **[pCloud](https://pcloud.com)**  
-
-  Swiss cloud storage provider featuring virtual drive mounting, lifetime storage plans, and optional client-side zero-knowledge encryption (pCloud Crypto).
-
-
-
-- **[MEGA](https://mega.io)**  
-
-  End-to-end user-controlled encrypted cloud storage and file sharing service with cross-platform sync clients and generous free storage.
-
-
-
-- **[Sync.com](https://sync.com)**  
-
-  Zero-knowledge encrypted cloud file storage and team collaboration platform built for HIPAA, PIPEDA, and GDPR compliance.
+| Product | Description | Starting Paid Tier | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| --- | --- | --- | --- | --- |
+| **[Google Drive](https://google.com)** | Cloud file storage and real-time collaborative workspace with AI-powered search, desktop sync clients, and Google Workspace integration. | **$1.99/mo** ($19.99/yr) for 100 GB (Google One Basic) | **15 GB** free forever (shared across Drive, Gmail, and Google Photos) | **~$3.30T** market cap (Alphabet) |
+| **[Microsoft OneDrive](https://microsoft.com)** | Personal and enterprise cloud storage platform tightly integrated with Windows, Microsoft 365, SharePoint, and Personal Vault security. | **$1.99/mo** ($19.99/yr) for 100 GB (Microsoft 365 Basic) | **5 GB** free forever | **~$3.27T** market cap (Microsoft) |
+| **[Dropbox](https://dropbox.com)** | Pioneer in block-level cloud file synchronization, cross-platform desktop sync, and external file sharing workflows. | **$9.99/mo** (Plus, 2 TB personal); **$15/user/mo** (Standard) | **2 GB** free forever (up to 3 connected devices) | **~$8.2B** market cap (~$2.5B annual revenue) |
+| **[Box](https://box.com)** | Enterprise cloud content management platform engineered for automated governance, compliance, and secure external collaboration. | **$5/user/mo** billed annually ($7/mo monthly, Business Starter; 3-user min); **$10/mo** Personal Pro | **10 GB** free forever (250 MB max file size, 1 file version, 5 Box Sign docs/mo) | **~$6.85B** market cap (~$1.3B annual revenue) |
+| **[Egnyte](https://egnyte.com)** | Hybrid cloud file management and content governance platform built for regulated industries and large unstructured file repositories. | **$22/user/mo** billed annually (Business Plan) | **14-day free trial** (Business/Enterprise features; no free-forever tier) | **~$1.5B** valuation (~$200M–$260M+ ARR) |
+| **[Backblaze B2 Cloud Storage](https://backblaze.com)** | S3-compatible cloud object and file backup storage offering low-cost per-terabyte pricing and native desktop/NAS sync integrations. | **$6.95/TB/mo** (~$0.00695/GB/mo); $0.01/GB egress above 3x stored data | **10 GB** free forever (free egress up to 3x stored data; 2,500 Class D API calls/day) | **~$500M** market cap (~$155M TTM revenue) |
+| **[MEGA](https://mega.io)** | End-to-end user-controlled encrypted cloud storage and file sharing service with cross-platform sync clients and generous free storage. | **€4.00/mo** billed annually for 200 GB (Essential) | **20 GB** free forever | **~$5M–$63M** est. annual revenue (private) |
+| **[Nextcloud Hub (Hosted Enterprise)](https://nextcloud.com)** | Managed enterprise content collaboration suite combining file sync and share, real-time office editing, groupware, and video calls. | **€71.29/user/yr** (Standard, 100-user min); 3rd-party managed hosts from **~$5–€15/mo** | **Self-hosted Community Edition:** unlimited users/storage free forever; **3rd-party managed:** short-term trial credits | **~$7M–$25M** est. ARR (private) |
+| **[pCloud](https://pcloud.com)** | Swiss cloud storage provider featuring virtual drive mounting, lifetime storage plans, and optional client-side zero-knowledge encryption (pCloud Crypto). | **$4.99/mo** ($49.99/yr) or **$199** lifetime for 500 GB (Premium) | **2 GB** base free forever (expandable up to **10 GB** via onboarding/referral tasks) | **~$4M–$10M** est. ARR (private) |
+| **[Sync.com](https://sync.com)** | Zero-knowledge encrypted cloud file storage and team collaboration platform built for HIPAA, PIPEDA, and GDPR compliance. | **$4/mo** (~$3.50/mo billed annually) for 150 GB; **$5–$6/user/mo** for Teams (1 TB, 3-user min) | **5 GB** free forever (3 password-protected links) | **~$5.1M** est. annual revenue (private) |
 
 
 
